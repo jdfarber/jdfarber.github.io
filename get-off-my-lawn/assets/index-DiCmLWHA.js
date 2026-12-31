@@ -4974,7 +4974,7 @@ void main() {
   vec3 lit(vec2 uv) {
     vec3 color = texture2D(tScene, uv).rgb;
     return color + min(color, 1.0) * texture2D(tLight, uv).rgb;
-  }`,eS=class extends tv{focus=100;isOn=!0;settings={maxBlur:.022,sharpBand:.07,falloff:.5};glints=new yi;scene;camera;sceneTarget=new ir(1,1,{...C9,samples:4,depthTexture:new gc(1,1,_)});light=new ir(1,1,{...C9,depthBuffer:!1});halfA=new ir(1,1,{type:v,depthBuffer:!1});halfB=new ir(1,1,{type:v,depthBuffer:!1});quad=new iv;lens={tDepth:{value:this.sceneTarget.depthTexture},near:{value:0},far:{value:0},focus:{value:0},viewHeight:{value:0},sharpBand:{value:0},falloff:{value:0}};halfTexel={value:new H};radius={value:new H};glint=new bl({uniforms:{...this.lens,texel:this.halfTexel},blending:2,vertexShader:`
+  }`,eS=class extends tv{focus=100;isOn=!0;settings={maxBlur:.0168,sharpBand:.2576,falloff:.5};glints=new yi;scene;camera;sceneTarget=new ir(1,1,{...C9,samples:4,depthTexture:new gc(1,1,_)});light=new ir(1,1,{...C9,depthBuffer:!1});halfA=new ir(1,1,{type:v,depthBuffer:!1});halfB=new ir(1,1,{type:v,depthBuffer:!1});quad=new iv;lens={tDepth:{value:this.sceneTarget.depthTexture},near:{value:0},far:{value:0},focus:{value:0},viewHeight:{value:0},sharpBand:{value:0},falloff:{value:0}};halfTexel={value:new H};radius={value:new H};glint=new bl({uniforms:{...this.lens,texel:this.halfTexel},blending:2,vertexShader:`
       varying vec2 vOffset;
       varying vec3 vColor;
       varying float vDepth, vReach;
